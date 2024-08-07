@@ -19,14 +19,14 @@ Framework: Choose the appropriate framework (e.g., Arduino, ESP-IDF).
 ### Adding Graphene library
 - **Option (A)**: Install the library using PlatformIO registry
 ![image](https://github.com/user-attachments/assets/21be61fd-a739-4568-8b21-0e80fed2ead9)
-- **Option (B)**: Install the library by cloning the library. Make sure you have a folder named graphene in your project's **lib** directory
+- **Option (B)**: Install the library by cloning the library into the lib folder.  
 Open a terminal in your project directory and run the following commands
 ```bash
 cd lib
 git clone git@github.com:javiercont97/graphene.git
 ```
 
-You should have the following file structure  
+You should have the following file structure. Make sure you have a folder named graphene in your project's **lib** directory  
 ![image](https://github.com/user-attachments/assets/a790ea57-d78f-4eca-bdac-81746fc85f10)
 
 ### Configuring the library
