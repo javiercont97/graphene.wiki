@@ -20,8 +20,8 @@ To begin using Graphene in your project:
 Refer to the [Getting started page](https://github.com/javiercont97/graphene/wiki/Getting-started) for more in-depth details.
 
 ## Documentation
-- API Reference: Detailed API documentation for all functions.
-- Examples: Step-by-step examples to help you get started.
+- [API Reference](https://github.com/javiercont97/graphene/wiki/API-reference): Detailed API documentation for all functions.
+- [Examples](https://github.com/javiercont97/graphene/wiki/Examples): Step-by-step examples to help you get started.
 
 ## License
 Graphene is licensed under the MIT License. See the [LICENSE file](https://github.com/javiercont97/graphene/blob/main/LICENSE) for more details.
