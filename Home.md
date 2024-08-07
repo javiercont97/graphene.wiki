@@ -19,31 +19,6 @@ To begin using Graphene in your project:
 
 Refer to the [Getting started page](https://github.com/javiercont97/graphene/wiki/Getting-started) for more in-depth details.
 
-## Build Instructions
-### PlatformIO
-Add the following build flags to your platformio.ini:
-
-```ini
-build_flags =  
-    -std=gnu++2a
-    -std=c++2a
-build_unflags = 
-    -fno-rtti
-    -std=gnu++14
-```
-
-### CMake
-Add these macro definitions in your CMakeLists.txt:
-
-```cmake
-# Enable the image format feature import/export
-add_definitions(-DENABLE_GRAPHENE_IMAGE_FORMAT)
-
-# Board+Display specific drivers (display and touch). Use only one at a time
-add_definitions(-DENABLE_STM32F769I_DRIVERS)
-add_definitions(-DENABLE_NODEMCU_DRIVERS)
-```
-
 ## Documentation
 - API Reference: Detailed API documentation for all functions.
 - Examples: Step-by-step examples to help you get started.
