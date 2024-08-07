@@ -41,7 +41,7 @@ build_unflags =
     -std=gnu++14
 ```
 
-In this example I am using the [STM32f769I Discovery board](https://www.st.com/en/evaluation-tools/32f769idiscovery.html) with MBED, by adding the `-D ENABLE_STM32F769I_DRIVERS` flag I am enabling the library's build-in drivers drivers for the touch screen on this board. If either your board or your display is not explicitly supported by the library you can always create your own drivers by implementing the correct interfaces, more details in the [Creating custom drivers page](https://github.com/javiercont97/graphene/wiki/Creating-custom-drivers)
+In this example I am using the [STM32f769I Discovery board](https://www.st.com/en/evaluation-tools/32f769idiscovery.html), by adding the `-D ENABLE_STM32F769I_DRIVERS` flag I am enabling the library's build-in drivers drivers for the touch screen on the board. If either your board or your display is not explicitly supported by the library you can always create your own drivers by implementing the correct interfaces, more details in the [Creating custom drivers page](https://github.com/javiercont97/graphene/wiki/Creating-custom-drivers)
 
 ### Next steps
 Now you can start developing graphical user interfaces with graphene. You can either continue reading:
