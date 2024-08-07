@@ -17,7 +17,7 @@ Framework: Choose the appropriate framework (e.g., Arduino, ESP-IDF).
 - Click “Finish” to create your project.
 
 ### Adding Graphene library
-- **Option (A)** (Recommended): Install the library using PlatformIO registry
+- **Option (A)** (Recommended): Install the library using PlatformIO registry  
 ![image](https://github.com/user-attachments/assets/21be61fd-a739-4568-8b21-0e80fed2ead9)
 - **Option (B)**: Install the library by cloning the library into the lib folder.  
 Open a terminal in your project directory and run the following commands
