@@ -17,6 +17,8 @@ To begin using Graphene in your project:
 - Configuration: Modify build flags in platformio.ini or CMakeLists.txt.
 - Examples: Explore the provided examples to understand usage and features.
 
+Refer to the [Getting started page](https://github.com/javiercont97/graphene/wiki/Getting-started) for more in-depth details.
+
 ## Build Instructions
 ### PlatformIO
 Add the following build flags to your platformio.ini:
