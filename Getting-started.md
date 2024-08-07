@@ -1,0 +1,2 @@
+# Introduction
+This guide will walk you through the steps to set up and use the Graphene library in your PlatformIO project. PlatformIO is an open-source ecosystem for IoT development with a cross-platform build system and library manager.
