@@ -4,11 +4,11 @@ This page provides a collection of examples demonstrating the capabilities of th
 ## Before you begin
 All of the following examples were created using [STM32f769I Discovery](https://www.st.com/en/evaluation-tools/32f769idiscovery.html) board but should work with minor changes on any other platform. Find the source code at [Graphene demo](https://github.com/javiercont97/graphene-demo) repository.
 
-## Drawing primitives
+## Examples
+### Color picker
 
+### Simple calculator
 
-## Layout system
+### Creating a custom widget
 
-## Multiple views/pages
-
-## Custom widgets
+### Using Custom fonts
